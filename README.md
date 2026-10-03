@@ -4,7 +4,7 @@
 
 ## 内容来源
 
-全书内容整理自公开网站 [duan.ayaseeri.com](https://duan.ayaseeri.com/)（段永平资料合集站），共 157 篇文章，按九大分类编排：
+全书内容整理自公开网站 [duan.ayaseeri.com](https://duan.ayaseeri.com/)（段永平资料合集站），共 159 篇文章，按九大分类编排：
 
 - 访谈实录
 - 投资问答录
